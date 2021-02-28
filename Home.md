@@ -1,4 +1,3 @@
-# Simple Kubernetes
 1. Basics
 2. Installation
 	* Create a LXC Container in proxmox
